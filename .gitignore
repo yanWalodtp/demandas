@@ -1,0 +1,5 @@
+# Arquivos compactados de backup (muito grandes para o Git)
+*.zip
+
+# Cópia duplicada da pasta backend (manter apenas `backend/`)
+backend - Copia/
